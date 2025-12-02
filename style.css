@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 9%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:100;
+    backdrop-filter: blur(5px);
+}
+
+.logo{
+    font-size:3rem;
+    font-weight:700;
+    color:#FDDDE6;
+    transition:0.3s;
+}
+
+.logo:hover{
+    transform:scale(1.1);
+}
+
+nav a{
+    font-size:1.8rem;
+    margin-left:35px;
+    transition:0.3s;
+    color:white;
+    padding-bottom:5px;
+    border-bottom:3px solid transparent;
+}
+
+nav a:hover,
+nav a.active{
+    color:#FDDDE6;
+    border-bottom:3px solid #FDDDE6;
+}
+
+
+
+.home{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    padding:0 10%;
+}
+
+.home-img img{
+    width:350px;
+    border-radius:50%;
+    box-shadow:0 0 40px #FDDDE6;
+    transition:0.3s;
+}
+
+.home-img img:hover{
+    transform:scale(1.05);
+}
+
+.home-content h1{
+    font-size:6rem;
+    font-weight:700;
+}
+
+.home-content h1 span{
+    color:#FDDDE6;
+}
+
+.home-content h3{
+    font-size:3.2rem;
+    margin-top:10px;
+}
+
+
+.typing-text span{
+    color:#FDDDE6;
+    font-weight:600;
+    border-right:3px solid #FDDDE6;
+    padding-right:5px;
+    animation:blink 0.7s infinite;
+}
+
+@keyframes blink{
+    50%{border-color:transparent;}
+}
+
+@keyframes typingWords{
+    0%{content:"Web Developer";}
+    25%{content:"Designer";}
+    75%{content:"Script Writer";}
+    100%{content:"Student";}
+}
+
+.typing-text span::before{
+    animation:typingWords 6s infinite;
+    content:"Web Developer";
+}
+
+
+.social-icons a{
+    color:#FDDDE6;
+    font-size:2.5rem;
+    margin-right:20px;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    transform:scale(1.3);
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    border:2px solid #FDDDE6;
+    border-radius:50px;
+    color:#FDDDE6;
+    font-size:1.6rem;
+    margin-top:20px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#FDDDE6;
+    color:black;
+    box-shadow:0 0 20px #FDDDE6;
+}
+
+@media (max-width:900px){
+    .home{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .home-img img{
+        width:240px;
+    }
+
+    header nav{
+        display:none;
+    }
+}

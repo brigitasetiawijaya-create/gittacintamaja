@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+ background-color: #000000;
+ display: flex; 
+ justify-content: center; 
+ padding: 30px;
+}
+.navbar {
+    width: 100%;
+    padding: 22px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background-color: #000;
+}
+
+.name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #FDDDE6;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #FDDDE6;
+}
+
+.name span {
+    color: #ffffff;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #FDDDE6;
+}
+
+.menu li a.active {
+    color: #FDDDE6;
+    border-bottom: 2px solid #FDDDE6;
+    padding-bottom: 5px;
+}
+
+.icon {
+    width: 20px;
+    filter: invert(100%);
+    transition: 0.2s;
+}
+.container {
+  display: flex;
+  width: 900px;
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 100px auto 0 auto;
+  box-shadow: 0 0 20px rgba(255, 182, 201, 0.15);
+}
+
+.sidebar {
+  width: 35%;
+  background-color: #141414;
+  padding: 20px;
+}
+
+.foto img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 12px rgba(255, 182, 201, 0.3);
+}
+
+.nama {
+  text-align: center;
+  color: #ff8aaa;
+  margin-bottom: 20px;
+  text-shadow: 0 0 6px rgba(255, 100, 140, 0.6);
+}
+
+.box {
+  background-color: #1b1b1b;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  box-shadow: 0 0 12px rgba(255, 120, 150, 0.5);
+  transform: translateY(-3px);
+}
+
+h3, h2 {
+  color: #cc6f86;
+  border-bottom: 2px solid #cc6f86;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+}
+
+p, li, strong {
+  color: #ffb6c9;
+}
+
+ul {
+  list-style: none;
+  margin-top: 8px;
+}
+
+ul li {
+  padding: 4px 0;
+}
+
+.main {
+  width: 65%;
+  padding: 30px;
+}
+
+.section {
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.section:hover {
+  box-shadow: 0 0 15px rgba(255, 120, 150, 0.4);
+  transform: translateY(-3px);
+}
+
+.main p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.pendidikan li, .pengalaman li {
+  margin-bottom: 15px;
+}

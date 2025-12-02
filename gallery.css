@@ -1,0 +1,118 @@
+body {
+    background-color: #0c0c0c;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    width: 100%;
+    padding: 22px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #FDDDE6;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #FDDDE6;
+}
+
+.name span {
+    color: #ffffff;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #FDDDE6;
+}
+
+.menu li a.active {
+    color: #FDDDE6;
+    border-bottom: 2px solid #FDDDE6;
+    padding-bottom: 5px;
+}
+
+.icon {
+    width: 20px;
+    filter: invert(100%);
+    transition: 0.2s;
+}
+
+.icon:hover {
+    transform: rotate(30deg);
+}
+.title {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.title span {
+    color: #FDDDE6;
+    text-shadow: 0 0 8px #FDDDE6;
+}
+.category {
+    text-align: left;
+    margin-left: 40px;
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.category a {
+    color: rgb(230, 230, 230);
+    margin-right: 35px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.category a.active {
+    color: #FDDDE6;
+    border-bottom: 3px solid #FDDDE6;
+    padding-bottom: 5px;
+    text-shadow: 0 0 8px #FDDDE6;
+}
+
+.category a:hover {
+    color: #FDDDE6;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 35px 40px;
+}
+
+.gallery img {
+    width: 160px;
+    height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px rgba(255, 122, 0, 0.2);
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255, 122, 0, 0.7);
+    border: 2px solid #FDDDE6;
+}
